@@ -1,0 +1,7 @@
+
+[Unit]
+Description=Rclone sync PBS to OCI
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/rclone sync /backup/pbs oci-crypt:pbs
